@@ -20,6 +20,20 @@ Junior Frontend Developer from Georgia. Currently studying Full Stack Developmen
 
 ## Projects
 
+### Lantern — City Exploration Game
+A gamified city-exploration app for Tbilisi: three new map quests near you every day at three difficulty levels, proven with a photo the server checks (GPS distance, reused-photo detection), plus streaks, weekly and season rankings and free walking tours. React + TypeScript frontend on Vercel, ASP.NET Core API in Docker with EF Core and PostgreSQL (Supabase).
+
+[Live Demo](https://lanternquest-theta.vercel.app/) · [GitHub](https://github.com/datogeguchadze1/CityExplorer)
+
+---
+
+### VELOCE Garage — 3D Car Catalog
+An interactive 3D car catalog with 21 models: open the doors, sit inside, tune the car and test-drive it on three tracks. C# backend (ASP.NET Core, SQL Server) with accounts, a shared leaderboard and an admin panel.
+
+[Live Demo](https://datogeguchadze1.github.io/CarHub/) · [GitHub](https://github.com/datogeguchadze1/CarHub)
+
+---
+
 ### LUXE Shop — E-commerce App
 Angular 21 e-commerce app with an AI chatbot (Gemini + Pinecone RAG), Telegram bot integration, automated order confirmation emails, and n8n automation workflows.
 
@@ -51,21 +65,7 @@ Train ticket booking system using Step Academy's railway API with a full authent
 ### Portfolio Website
 Personal portfolio with dark/light theme toggle and Georgian/English language switch.
 
-[Live Demo](https://dato-portfolio.netlify.app/) · [GitHub](datogeguchadze1/angular-portfolio-2-)
-
----
-
-### Samurai
-Samurai style website with cool stuff.
-
-[Live Demo](https://samurai-project.netlify.app/) · [GitHub](https://github.com/datogeguchadze1/samurai-project)
-
----
-
-### Western
-Western style website with cool stuff.
-
-[Live Demo](https://western-style.netlify.app/) · [GitHub](https://github.com/datogeguchadze1/western-style)
+[Live Demo](https://dato-portfolio.netlify.app/) · [GitHub](https://github.com/datogeguchadze1/Portfolio)
 
 ## Contact
 
