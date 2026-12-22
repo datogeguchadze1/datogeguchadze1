@@ -14,6 +14,9 @@ Junior Frontend Developer from Georgia. Currently studying Full Stack Developmen
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 
 ---
@@ -34,6 +37,13 @@ An interactive 3D car catalog with 21 models: open the doors, sit inside, tune t
 
 ---
 
+### CodeCraft — Interactive JavaScript Course
+A bilingual (English/Georgian) platform for learning JavaScript, TypeScript, React and Next.js: 114 lessons, each with a browser code editor (Monaco), exercises checked by real tests in an in-browser sandbox, and quizzes, plus an admin CMS. Next.js, TypeScript and Supabase (Auth, Postgres with row-level security, Storage) on Vercel.
+
+[Live Demo](https://codecraft-kappa-ten.vercel.app) · Source code is private
+
+---
+
 ### LUXE Shop — E-commerce App
 Angular 21 e-commerce app with an AI chatbot (Gemini + Pinecone RAG), Telegram bot integration, automated order confirmation emails, and n8n automation workflows.
 
@@ -45,13 +55,6 @@ Angular 21 e-commerce app with an AI chatbot (Gemini + Pinecone RAG), Telegram b
 Clean weather application with real-time data.
 
 [Live Demo](https://test-weather-website-v1.netlify.app/) · [GitHub](https://github.com/datogeguchadze1/weather-app)
-
----
-
-### Todo App
-Task management app built with Angular.
-
-[Live Demo](https://homework-todo-v1.netlify.app) · [GitHub](https://github.com/datogeguchadze1/Todo)
 
 ---
 
