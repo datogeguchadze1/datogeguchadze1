@@ -36,8 +36,8 @@ An interactive 3D car catalog with 21 models: open the doors, sit inside, tune t
 
 ---
 
-### CodeCraft — Interactive JavaScript Course
-A bilingual (English/Georgian) platform for learning JavaScript, TypeScript, React and Next.js: 114 lessons, each with a browser code editor (Monaco), exercises checked by real tests in an in-browser sandbox, and quizzes, plus an admin CMS. Next.js, TypeScript and Supabase (Auth, Postgres with row-level security, Storage) on Vercel.
+### CodeCraft — Interactive Programming Course
+A bilingual (English/Georgian) platform for learning to code: 172 lessons in JavaScript, TypeScript, React, Next.js, Python, C# and SQL, each with a browser code editor (Monaco), exercises checked by real tests in an in-browser sandbox, and quizzes, plus guided projects, interactive visualizations and an admin CMS. Next.js, TypeScript and Supabase (Auth, Postgres with row-level security, Storage) on Vercel.
 
 [Live Demo](https://codecraft-kappa-ten.vercel.app) · [Source Code](https://github.com/datogeguchadze1/LR)
 
